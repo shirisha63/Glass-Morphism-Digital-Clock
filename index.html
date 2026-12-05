@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glass Morphism Digital Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-circle circle-one"></div>
+    <div class="background-circle circle-two"></div>
+
+    <main class="clock-container">
+
+        <div class="clock-header">
+            <span class="live-dot"></span>
+            <p>LIVE DIGITAL CLOCK</p>
+        </div>
+
+        <h1>Time <span>Zone</span></h1>
+        <p class="subtitle">Every second matters.</p>
+
+        <div class="analog-clock">
+            <div class="number number-12">12</div>
+            <div class="number number-3">3</div>
+            <div class="number number-6">6</div>
+            <div class="number number-9">9</div>
+
+            <div class="hand hour-hand" id="hourHand"></div>
+            <div class="hand minute-hand" id="minuteHand"></div>
+            <div class="hand second-hand" id="secondHand"></div>
+
+            <div class="center-dot"></div>
+        </div>
+
+        <div class="digital-time">
+            <span id="hours">00</span>
+            <span class="colon">:</span>
+            <span id="minutes">00</span>
+            <span class="colon">:</span>
+            <span id="seconds">00</span>
+            <span id="ampm" class="ampm">AM</span>
+        </div>
+
+        <p id="date" class="date"></p>
+
+        <div class="clock-footer">
+            <span>TIME FORMAT</span>
+
+            <button id="formatToggle" class="toggle-button">
+                12 HOUR
+            </button>
+        </div>
+
+        <p class="footer-text">Designed with precision & elegance</p>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
